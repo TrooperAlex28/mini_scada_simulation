@@ -1,2 +1,3 @@
-# mini_scada_simulation
-Simulation de données industrielles, analyse et log d'anomalies
+# Simulation d'une ligne de production industrielle avec Python
+
+Génération de données machines (température, vibration, capteurs), détection d’anomalies et historisation des événements.
